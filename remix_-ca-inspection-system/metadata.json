@@ -1,0 +1,8 @@
+{
+  "name": "Remix: CA Inspection System",
+  "description": "Communications Authority Inspection System for FM Radio and TV Stations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
